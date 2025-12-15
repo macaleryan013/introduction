@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Introduction</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .card {
+            background: #ffffff;
+            max-width: 480px;
+            width: 100%;
+            border-radius: 20px;
+            padding: 30px 25px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+            animation: fadeIn 0.8s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 25px;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        /* Profile Image */
+        .image {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 25px;
+        }
+
+        .image img {
+            width: 160px;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid #764ba2;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .image img:hover {
+            transform: scale(1.08);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Info Section */
+        .info {
+            margin-bottom: 20px;
+        }
+
+        .info p {
+            font-size: 15px;
+            color: #444;
+            margin-bottom: 10px;
+        }
+
+        .info strong {
+            color: #764ba2;
+        }
+
+        /* Hobbies */
+        .hobbies {
+            margin-top: 15px;
+        }
+
+        .hobbies span {
+            display: inline-block;
+            background: linear-gradient(135deg, #f0f0f0, #e6e6e6);
+            padding: 7px 14px;
+            border-radius: 25px;
+            font-size: 13px;
+            margin: 6px 6px 0 0;
+            transition: background 0.3s, transform 0.3s;
+        }
+
+        .hobbies span:hover {
+            background: #764ba2;
+            color: #fff;
+            transform: translateY(-2px);
+        }
+
+        /* Expectation */
+        .expectation {
+            margin-top: 25px;
+            padding: 15px;
+            background: #f7f7f7;
+            border-left: 5px solid #764ba2;
+            border-radius: 8px;
+            font-style: italic;
+            color: #555;
+        }
+
+        /* Contact */
+        .contact {
+            margin-top: 25px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: #fff;
+            padding: 18px;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        .contact p {
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        .contact span {
+            display: block;
+            font-weight: 300;
+            margin-top: 4px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>My Introduction</h1>
+
+        <div class="image">
+            <img src="macale.png" alt="Ryan Macale">
+        </div>
+
+        <div class="info">
+            <p><strong>Name:</strong> Ryan Macale</p>
+            <p><strong>Age:</strong> 22 years old</p>
+            <p><strong>Location:</strong> Santo Rosario, Hagonoy, Bulacan</p>
+
+            <div class="hobbies">
+                <p><strong>Hobbies:</strong></p>
+                <span>🎌 Watching Anime</span>
+                <span>🎮 Online Games</span>
+                <span>🎧 Music</span>
+                <span>🏍️ Riding</span>
+            </div>
+        </div>
+
+        <div class="expectation">
+            Expectation: To learn a lot while enjoying my studies.
+        </div>
+
+        <div class="contact">
+            <p><strong>Contact Information</strong></p>
+            <span>📞 0942 257 1979</span>
+            <span>✉️ macaleryan018@gmail.com</span>
+        </div>
+    </div>
+
+</body>
+</html>
